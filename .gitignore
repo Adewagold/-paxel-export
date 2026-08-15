@@ -1,0 +1,8 @@
+# Generated output — regenerate with: python3 sanitize.py
+.claude/
+git-history/
+redaction-report.md
+
+# Python
+__pycache__/
+*.pyc
